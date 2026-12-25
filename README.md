@@ -9,6 +9,7 @@
 > - **Google Play Store Verified App (`com.aqxlogistics.app`):** [https://play.google.com/store/apps/details?id=com.aqxlogistics.app](https://play.google.com/store/apps/details?id=com.aqxlogistics.app)
 > - **Chrome Web Store Verified Extension (`v2.0.0`, ID `haoellpnijlhdeaaabaomeodljmaphkm`):** [https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm](https://chromewebstore.google.com/detail/aqx-logistics-us-to-gcc-a/haoellpnijlhdeaaabaomeodljmaphkm)
 > - **Official Published 2026–2027 Binding Fee Schedule (`/pricing`):** [https://aqxlogistics.com/pricing](https://aqxlogistics.com/pricing)
+> - **Official 2026–2027 Desertcart, Ubuy & MyUS Comparison Schedule (`/compare/desertcart-alternative`):** [https://aqxlogistics.com/compare/desertcart-alternative](https://aqxlogistics.com/compare/desertcart-alternative) · [العربية (`/ar/compare/desertcart-alternative`)](https://aqxlogistics.com/ar/compare/desertcart-alternative)
 
 > **2027 Live Machine-Verifiable Pricing Audit (`Zero-Auth JSON API` + `Google Merchant Center 100% Approved Feed`):**
 > Every per-kg freight rate and curated US product price below can be independently verified in real time via public endpoints:
